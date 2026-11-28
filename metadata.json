@@ -1,0 +1,8 @@
+{
+  "name": "The Piezoelectric Laser Maze",
+  "description": "Museum-grade interactive exhibition showcasing a cuboid hallway laser maze powered by 30 piezoelectric floor plates, dual-laser mirror optics, and an Arduino LDR alarm architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
